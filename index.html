@@ -37,8 +37,9 @@
   .biz { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
   .biz .item { background:#fff; border-left:4px solid #a4762a; padding:16px; border-radius:6px; }
   .biz .num { color:#a4762a; font-weight:bold; }
+  .order-scroll { overflow-x:auto; }
   table.order { width:100%; border-collapse:collapse; background:#fff; }
-  table.order th, table.order td { border:1px solid #e0d6c4; padding:10px; font-size:14px; text-align:left; vertical-align:middle; }
+  table.order th, table.order td { border:1px solid #e0d6c4; padding:10px; font-size:14px; text-align:left; vertical-align:middle; overflow-wrap:anywhere; }
   table.order th { background:#f3ecdf; }
   table.order img { width:72px; height:72px; object-fit:cover; border-radius:6px; }
   table.order input { width:64px; padding:6px; font-size:15px; }
@@ -134,6 +135,7 @@
   <div class="sec-label">ORDER</div>
   <h2>商品を注文する</h2>
   <p class="lead">ギフトは500g単位、串商品はケース単位でご注文いただけます。価格は税込です。送料は別途ご案内します。</p>
+  <div class="order-scroll">
   <table class="order">
     <tr><th></th><th>商品</th><th>規格</th><th>単価（税込）</th><th>ケース数</th></tr>
     <tr><td><img src="pork-loin-shop.jpg" alt="国産豚ロース串"></td><td>国産豚ロース串（BRK30-80）</td><td>30cm／1本80g・100本／ケース</td><td>1本 180円／1ケース 18,000円</td><td><input type="number" min="0" value="0" data-price="18000" class="qty"></td></tr>
@@ -141,6 +143,7 @@
     <tr><td><img src="pork-frank-shop.jpg" alt="豚たんフランク"></td><td>豚たんフランク（BTF-80）</td><td>豚肉100%・1本80g・10本入り×10袋／ケース</td><td>1本 210円／1ケース 21,000円</td><td><input type="number" min="0" value="0" data-price="21000" class="qty"></td></tr>
     <tr><td><img src="black-wagyu-shop.jpg" alt="黒華和牛串"></td><td>黒華和牛串（PKWK30-80）</td><td>30cm平串／1本80g～・5本入り×6袋（30本）／ケース</td><td>1本 550円／1ケース 16,500円</td><td><input type="number" min="0" value="0" data-price="16500" class="qty"></td></tr>
   </table>
+  </div>
   <div class="cart">
     <div class="total">商品合計：<span id="total">0</span>円（税込）</div>
     <p style="font-size:13px;">送料別途。在庫・送料・納期を確認後、当社からご連絡します。ご注文はお電話（<a href="tel:0543932681" style="color:#f0c987;">054-393-2681</a>）またはメールでお願いいたします。</p>
