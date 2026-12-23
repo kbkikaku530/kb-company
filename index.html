@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KBインターナショナルフードサービス｜静岡・清水の食肉加工・卸売</title>
+<meta name="description" content="静岡市清水区の食肉加工・卸売、KBインターナショナルフードサービス。世界の輸入肉、銘柄和牛、国産肉。食肉加工から卸売、包材まで、お店の「必要」に応えます。">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; color:#222; background:#faf7f2; line-height:1.8; }
+  img { max-width:100%; display:block; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 16px; }
+  header { background:#1a1a1a; color:#fff; padding:14px 0; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+  header .name { font-size:18px; font-weight:bold; letter-spacing:.05em; }
+  header .tel { font-size:15px; }
+  header .tel a { color:#f0c987; text-decoration:none; font-weight:bold; }
+  .hero { position:relative; }
+  .hero img { width:100%; height:52vh; min-height:320px; object-fit:cover; }
+  .hero .catch { position:absolute; inset:0; background:rgba(0,0,0,.45); color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
+  .hero .catch .sub { font-size:14px; letter-spacing:.3em; margin-bottom:10px; }
+  .hero .catch h1 { font-size:clamp(26px,6vw,44px); line-height:1.4; margin-bottom:12px; }
+  .hero .catch p { font-size:clamp(14px,2.6vw,17px); }
+  .hero .catch .tags { margin-top:14px; font-size:13px; letter-spacing:.15em; border:1px solid #fff; padding:4px 14px; border-radius:999px; }
+  section { padding:44px 0 8px; }
+  h2 { font-size:24px; margin-bottom:6px; }
+  .sec-label { color:#a4762a; font-size:12px; letter-spacing:.3em; font-weight:bold; }
+  .lead { color:#555; margin-bottom:20px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid #e5ddd0; border-radius:10px; overflow:hidden; }
+  .card img { width:100%; height:200px; object-fit:cover; }
+  .card .body { padding:14px 16px 18px; }
+  .card h3 { font-size:18px; margin-bottom:4px; }
+  .card .kind { color:#a4762a; font-size:12px; font-weight:bold; letter-spacing:.1em; }
+  .card p { font-size:14px; color:#444; }
+  .biz { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .biz .item { background:#fff; border-left:4px solid #a4762a; padding:16px; border-radius:6px; }
+  .biz .num { color:#a4762a; font-weight:bold; }
+  table.order { width:100%; border-collapse:collapse; background:#fff; }
+  table.order th, table.order td { border:1px solid #e0d6c4; padding:10px; font-size:14px; text-align:left; vertical-align:middle; }
+  table.order th { background:#f3ecdf; }
+  table.order img { width:72px; height:72px; object-fit:cover; border-radius:6px; }
+  table.order input { width:64px; padding:6px; font-size:15px; }
+  .cart { background:#1a1a1a; color:#fff; border-radius:10px; padding:18px; margin-top:16px; }
+  .cart .total { font-size:20px; font-weight:bold; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+  .steps .step { background:#fff; border:1px solid #e5ddd0; border-radius:10px; padding:16px; }
+  .about { background:#fff; border:1px solid #e5ddd0; border-radius:10px; padding:20px; }
+  .about table { width:100%; border-collapse:collapse; }
+  .about th, .about td { padding:8px 6px; border-bottom:1px solid #eee; text-align:left; font-size:15px; vertical-align:top; }
+  .about th { width:110px; color:#a4762a; }
+  .shops { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .shops a { display:block; background:#a41f1f; color:#fff; text-decoration:none; border-radius:10px; padding:20px; }
+  .shops a.food { background:#1a1a1a; }
+  .shops .t { font-size:19px; font-weight:bold; margin-bottom:4px; }
+  .shops .d { font-size:13px; opacity:.9; }
+  .contact { text-align:center; padding:40px 0 56px; }
+  .contact .big { font-size:clamp(22px,5vw,32px); font-weight:bold; margin-bottom:10px; }
+  .contact a.telnum { font-size:26px; color:#a4762a; font-weight:bold; text-decoration:none; }
+  .btn { display:inline-block; margin-top:12px; background:#a4762a; color:#fff; padding:10px 26px; border-radius:999px; text-decoration:none; font-weight:bold; }
+  .gift { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; align-items:start; }
+  footer { background:#1a1a1a; color:#ccc; text-align:center; padding:22px 10px; font-size:13px; }
+  .note { font-size:12px; color:#777; margin-top:8px; }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"KBインターナショナルフードサービス","telephone":"054-393-2681","faxNumber":"054-393-2682","email":"kbkikaku530@gmail.com","address":{"@type":"PostalAddress","postalCode":"424-0305","addressRegion":"静岡県","addressLocality":"静岡市清水区","streetAddress":"小島町995-11"},"founder":"東 浩行"}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="name">KBインターナショナルフードサービス</div>
+    <div class="tel">TEL <a href="tel:0543932681">054-393-2681</a></div>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="furano-wagyu.png" alt="A5富良野和牛 肩ロース">
+  <div class="catch">
+    <div class="sub">静岡・清水から、食の現場へ。</div>
+    <h1>お肉の仕入れを、<br>もっと頼もしく。</h1>
+    <p>世界の輸入肉、銘柄和牛、国産肉。<br>食肉加工から卸売、包材まで、お店の「必要」に応えます。</p>
+    <div class="tags">ネット販売 ／ 食肉加工 ／ 食肉卸売 ／ 包材卸売</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section>
+  <div class="sec-label">FURANO WAGYU GIFT</div>
+  <h2>大切な方への贈り物に</h2>
+  <p class="lead">最上ランク A5等級 富良野和牛 切り落とし。きめ細かな霜降りが目を引く、富良野和牛。すき焼きを囲むひとときに、和牛の贈り物はいかがでしょうか。</p>
+  <div class="gift">
+    <img src="furano-gift-000.jpg" alt="富良野和牛ギフトチラシ" style="border-radius:10px;">
+    <div>
+      <p><strong>500g（すき焼き用） 6,180円（税込）</strong></p>
+      <p>お届け方法・送料はご注文の際にご案内いたします。</p>
+      <p>ギフトのご注文・お問い合わせ<br>電話で注文：<a href="tel:0543932681">054-393-2681</a><br>お問い合わせ：10時〜15時</p>
+      <p class="note">※写真はイメージです。</p>
+      <p style="margin-top:14px;"><a href="https://line.me/" target="_blank" rel="noopener"><img src="line-official.jpg" alt="LINE公式アカウント 友だち追加" style="border-radius:10px;"></a></p>
+      <p class="note">LINE公式アカウントはじめました。価格のご案内やお得な情報をお届けします。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">OUR BUSINESS</div>
+  <h2>食肉も、加工も、包材も。</h2>
+  <p class="lead">飲食店・販売店・イベント出店の皆さまへ。用途に合わせた商品や加工をご相談ください。</p>
+  <div class="biz">
+    <div class="item"><div class="num">01</div><h3>食肉卸売</h3><p>世界の輸入肉から銘柄和牛、国産の牛・豚・鶏まで。メニューや用途に合うお肉をご相談いただけます。</p></div>
+    <div class="item"><div class="num">02</div><h3>食肉加工</h3><p>串商品、スライス、ミンチなど、調理の現場で使いやすい形へ。規格や必要数量をお聞かせください。</p></div>
+    <div class="item"><div class="num">03</div><h3>包材卸売・ネット販売</h3><p>食品を扱う現場に必要な包材も取り扱っています。お肉とあわせた仕入れのご相談を承ります。</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">PRODUCTS</div>
+  <h2>取扱商品</h2>
+  <div class="cards">
+    <div class="card"><img src="diamond-fuji-yakiniku.jpg" alt="ダイヤモンド富士 焼肉カット"><div class="body"><div class="kind">銘柄牛 ／ A5・M10番以上</div><h3>ダイヤモンド富士 焼肉カット</h3><p>A5・M10番以上の銘柄牛ダイヤモンド富士。きめ細かな霜降りを楽しめる焼肉カットです。1パック / 80g</p></div></div>
+    <div class="card"><img src="tongue.jpg" alt="豚たん串"><div class="body"><div class="kind">やきとんシリーズ</div><h3>豚たん串</h3><p>豚たんの味わいを楽しむ、存在感のある串商品。屋台やイベントのメニューに。豚たん串 30cm / 100g、トロ豚たん串 30cm / 80g（タン元を使用した当社限定商品）</p></div></div>
+    <div class="card"><img src="beef.jpg" alt="アメリカ産 牛バラスライス"><div class="body"><div class="kind">輸入肉・スライス商品</div><h3>アメリカ産 牛バラスライス</h3><p>牛丼や焼肉など、毎日のメニューで活躍する牛バラスライス。必要な数量や用途をご相談ください。</p></div></div>
+    <div class="card"><img src="diamond-fuji-photo-3.jpg" alt="ダイヤモンド富士 和牛モモステーキカット"><div class="body"><div class="kind">銘柄和牛 ／ A5・M10番以上</div><h3>ダイヤモンド富士 和牛モモステーキカット</h3><p>A5・M10番以上のダイヤモンド富士。きめ細かな霜降りを楽しめる和牛モモのステーキカットです。ご希望の規格や数量をご相談ください。</p></div></div>
+    <div class="card"><img src="pork-tongue-frank.png" alt="豚たんフランク"><div class="body"><div class="kind">当社オリジナル商品</div><h3>豚たんフランク</h3><p>豚肉100%の、当社オリジナルの豚たんフランクです。1本 80g UP</p></div></div>
+    <div class="card"><img src="tokachi-wine-beef-1.jpg" alt="十勝ワインビーフ"><div class="body"><div class="kind">経産和牛 ／ 再肥育</div><h3>十勝ワインビーフ</h3><p>出産を経験した経産和牛を、再びじっくりと育てた和牛です。濃厚な味わいと豊かな旨味を楽しめる一品です。</p></div></div>
+  </div>
+  <p class="note">※写真はイメージです。規格・価格・在庫状況はお問い合わせください。</p>
+  <p style="margin-top:10px;">そのほかの取扱商品：銘柄和牛／国産牛・豚・鶏／国産豚ガツ串／国産豚ハツ串／フランク／食品包材</p>
+</section>
+
+<section>
+  <div class="sec-label">ORDER</div>
+  <h2>商品を注文する</h2>
+  <p class="lead">ギフトは500g単位、串商品はケース単位でご注文いただけます。価格は税込です。送料は別途ご案内します。</p>
+  <table class="order">
+    <tr><th></th><th>商品</th><th>規格</th><th>単価（税込）</th><th>ケース数</th></tr>
+    <tr><td><img src="pork-loin-shop.jpg" alt="国産豚ロース串"></td><td>国産豚ロース串（BRK30-80）</td><td>30cm／1本80g・100本／ケース</td><td>1本 180円／1ケース 18,000円</td><td><input type="number" min="0" value="0" data-price="18000" class="qty"></td></tr>
+    <tr><td><img src="pork-gatsu-shop.jpg" alt="国産豚ガツ串"></td><td>国産豚ガツ串（BGK30-80）</td><td>30cm／1本80g・100本／ケース</td><td>1本 160円／1ケース 16,000円</td><td><input type="number" min="0" value="0" data-price="16000" class="qty"></td></tr>
+    <tr><td><img src="pork-frank-shop.jpg" alt="豚たんフランク"></td><td>豚たんフランク（BTF-80）</td><td>豚肉100%・1本80g・10本入り×10袋／ケース</td><td>1本 210円／1ケース 21,000円</td><td><input type="number" min="0" value="0" data-price="21000" class="qty"></td></tr>
+    <tr><td><img src="black-wagyu-shop.jpg" alt="黒華和牛串"></td><td>黒華和牛串（PKWK30-80）</td><td>30cm平串／1本80g～・5本入り×6袋（30本）／ケース</td><td>1本 550円／1ケース 16,500円</td><td><input type="number" min="0" value="0" data-price="16500" class="qty"></td></tr>
+  </table>
+  <div class="cart">
+    <div class="total">商品合計：<span id="total">0</span>円（税込）</div>
+    <p style="font-size:13px;">送料別途。在庫・送料・納期を確認後、当社からご連絡します。ご注文はお電話（<a href="tel:0543932681" style="color:#f0c987;">054-393-2681</a>）またはメールでお願いいたします。</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">HOW TO ORDER</div>
+  <h2>仕入れの相談は、お気軽に。</h2>
+  <div class="steps">
+    <div class="step"><strong>01 / ご相談</strong><h3>用途をお聞かせください</h3><p>商品名・数量・ご希望の規格・納品時期を、電話またはメールでお知らせください。</p></div>
+    <div class="step"><strong>02 / お見積もり</strong><h3>条件を確認します</h3><p>在庫や加工内容を確認し、価格や納品方法などのお取引条件をご案内します。</p></div>
+    <div class="step"><strong>03 / ご注文</strong><h3>内容を確認して手配</h3><p>商品と条件にご納得いただいたうえで、ご注文内容を確認して手配します。</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">ONLINE SHOPS</div>
+  <h2>ネットのお店</h2>
+  <div class="shops">
+    <a class="food" href="https://kbkikaku530.github.io/kbfoodshop/" target="_blank" rel="noopener"><div class="t">KB FOODSHOP</div><div class="d">肉の卸しが営む、小さな食品スーパー。富良野和牛からホルモンまで、ご家庭にもお届けします。</div></a>
+    <a href="https://kbkikaku530.github.io/kb-gekiyasu/" target="_blank" rel="noopener"><div class="t">KB激安ミートSHOP</div><div class="d">小さな町のQR専用スーパー。店頭受け取り専用、2027年1月15日オープン。</div></a>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">ABOUT KB</div>
+  <h2>会社概要</h2>
+  <div class="about">
+    <table>
+      <tr><th>名称</th><td>KBインターナショナルフードサービス</td></tr>
+      <tr><th>代表</th><td>東 浩行</td></tr>
+      <tr><th>所在地</th><td>〒424-0305 静岡県静岡市清水区小島町995-11</td></tr>
+      <tr><th>事業内容</th><td>ネット販売・食肉加工・食肉卸売・包材卸売</td></tr>
+      <tr><th>取扱商品</th><td>世界の輸入肉・銘柄和牛・国産肉</td></tr>
+      <tr><th>電話 / FAX</th><td>054-393-2681 / 054-393-2682</td></tr>
+      <tr><th>メール</th><td><a href="mailto:kbkikaku530@gmail.com">kbkikaku530@gmail.com</a></td></tr>
+    </table>
+    <p style="margin-top:14px;"><img src="digital-card-qr.jpg" alt="デジタル名刺QRコード" style="width:180px;border-radius:8px;"></p>
+    <p class="note">デジタル名刺：スマートフォンのカメラで読み取れます。</p>
+  </div>
+</section>
+
+<div class="contact">
+  <div class="big">お肉のこと、まずはKBに。</div>
+  <p>仕入れ・商品規格・加工・包材のご相談を承ります。</p>
+  <p style="margin-top:10px;">電話でのお問い合わせ<br><a class="telnum" href="tel:0543932681">054-393-2681</a></p>
+  <a class="btn" href="mailto:kbkikaku530@gmail.com">メールで問い合わせる</a>
+  <p class="note">FAX：054-393-2682</p>
+</div>
+
+</div>
+<footer>KBインターナショナルフードサービス｜静岡県静岡市清水区小島町995-11｜TEL 054-393-2681</footer>
+<script>
+  function calc(){ var t=0; document.querySelectorAll('.qty').forEach(function(q){ var v=parseInt(q.value||'0',10); if(v>0){ t += v * parseInt(q.dataset.price,10); } }); document.getElementById('total').textContent = t.toLocaleString('ja-JP'); }
+  document.querySelectorAll('.qty').forEach(function(q){ q.addEventListener('input', calc); });
+</script>
+</body>
+</html>
